@@ -1,0 +1,240 @@
+body {
+  background-color: #fafafa;
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+.logo {
+  font-family: "Playfair Display", serif;
+  font-size: 36px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  color: #ffffff;
+  text-decoration: none;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.3);
+}
+
+.home-header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 10;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 24px 5%;
+  background-color: transparent;
+}
+
+nav {
+  display: flex;
+  gap: 32px;
+}
+
+nav a {
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  text-decoration: none;
+  color: #ffffff;
+  transition: color 0.3s ease;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.3);
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+nav a:hover {
+  color: #c5a572;
+}
+
+.profile-button:hover {
+  background-color: #c5a572;
+  color: #252525;
+}
+
+.icon-button:hover {
+  color: #c5a572;
+}
+
+.icon-button {
+  border: none;
+  background: transparent;
+  color: #ffffff;
+  font-size: 14px;
+  cursor: pointer;
+  transition: color 0.3s ease;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.3);
+}
+
+.profile-button {
+  text-decoration: none;
+  background-color: #ffffff;
+  color: #252525;
+  padding: 11px 22px;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.hero {
+  height: 100vh;
+}
+
+.carousel-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.slide-content {
+  position: absolute;
+  bottom: 100px;
+  left: 5%;
+  color: #ffffff;
+  z-index: 2;
+}
+
+.slide-content h1 {
+  font-family: "Playfair Display", serif;
+  font-size: 64px;
+  font-weight: 600;
+  margin: 0 0 10px;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.3);
+}
+
+.slide-content p {
+  font-size: 16px;
+  letter-spacing: 2px;
+  margin: 0;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.3);
+}
+
+.carousel-slide {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: none;
+}
+
+.carousel-slide.active {
+  display: block;
+}
+
+.carousel {
+  height: 100%;
+}
+
+.slide-cta {
+  position: absolute;
+  bottom: 45px;
+  right: 5%;
+  z-index: 2;
+
+  padding: 14px 28px;
+  background-color: #ffffff;
+  color: #252525;
+
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+
+  border-radius: 4px;
+  transition: all 0.3s ease;
+}
+
+.slide-cta:hover {
+  background-color: #c5a572;
+  color: #252525;
+}
+
+.carousel-slide::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.3),
+    transparent 30%,
+    transparent 70%,
+    rgba(0, 0, 0, 0.15)
+  );
+
+  z-index: 1;
+  pointer-events: none;
+}
+
+.carousel-controls {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  transform: translateY(-50%);
+
+  display: flex;
+  justify-content: space-between;
+  padding: 0 24px;
+
+  z-index: 3;
+  pointer-events: none;
+}
+
+.carousel-controls button {
+  width: 44px;
+  height: 44px;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.15);
+  color: #ffffff;
+  cursor: pointer;
+  pointer-events: auto;
+  transition: background-color 0.3s ease;
+}
+
+.carousel-controls button:hover {
+  background-color: rgba(0, 0, 0, 0.45);
+}
+
+.carousel-pagination {
+  position: absolute;
+  bottom: 25px;
+  left: 50%;
+  transform: translateX(-50%);
+
+  display: flex;
+  gap: 10px;
+
+  z-index: 3;
+}
+
+.pagination-dot {
+  width: 8px;
+  height: 8px;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.5);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.pagination-dot.active {
+  background-color: #ffffff;
+  transform: scale(1.3);
+}

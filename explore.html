@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Explore Fragrances | ESSORA</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/explore.css" />
+  </head>
+
+  <body>
+    <header class="inner-header">
+      <a href="index.html" class="logo">ESSORA</a>
+
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="explore.html" class="active">Explore</a>
+        <a href="discover.html">Discover</a>
+        <a href="compare.html">Compare</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-button">Search</button>
+        <button class="icon-button">Wishlist</button>
+        <a href="#" class="profile-button">Sign In</a>
+      </div>
+    </header>
+    <main class="explore-page">
+      <!-- Page Introduction -->
+      <section class="explore-intro">
+        <h1>Explore Fragrances</h1>
+        <p>Find the fragrance that defines you.</p>
+      </section>
+
+      <!-- Search and Sorting -->
+      <section class="explore-toolbar">
+        <div class="search-box">
+          <input type="search" placeholder="Search perfumes or brands..." />
+        </div>
+
+        <div class="sort-box">
+          <label for="sort">Sort by:</label>
+
+          <select id="sort">
+            <option value="popular">Popularity</option>
+            <option value="name">Name</option>
+            <option value="newest">Newest</option>
+          </select>
+        </div>
+      </section>
+
+      <!-- Main Content -->
+      <section class="explore-content">
+        <!-- Filters Sidebar -->
+        <aside class="filters-sidebar">
+          <h2>Filters</h2>
+
+          <div class="filter-group">
+            <details open>
+              <summary>Brand</summary>
+              <div class="filter-options">
+                <label><input type="checkbox" value="dior" /> Dior</label>
+                <label><input type="checkbox" value="creed" /> Creed</label>
+                <label><input type="checkbox" value="chanel" /> Chanel</label>
+                <label
+                  ><input type="checkbox" value="pdm" /> Parfums de Marly</label
+                >
+                <label
+                  ><input type="checkbox" value="ysl" /> Yves Saint
+                  Laurent</label
+                >
+                <label
+                  ><input type="checkbox" value="tom-ford" /> Tom Ford</label
+                >
+              </div>
+            </details>
+          </div>
+
+          <div class="filter-group">
+            <details open>
+              <summary>Gender</summary>
+              <div class="filter-options">
+                <label><input type="checkbox" value="men" /> Men</label>
+                <label><input type="checkbox" value="women" /> Women</label>
+                <label><input type="checkbox" value="unisex" /> Unisex</label>
+              </div>
+            </details>
+          </div>
+
+          <div class="filter-group">
+            <details open>
+              <summary>Season</summary>
+              <div class="filter-options">
+                <label><input type="checkbox" value="spring" /> Spring</label>
+                <label><input type="checkbox" value="summer" /> Summer</label>
+                <label><input type="checkbox" value="autumn" /> Autumn</label>
+                <label><input type="checkbox" value="winter" /> Winter</label>
+              </div>
+            </details>
+          </div>
+
+          <div class="filter-group">
+            <details open>
+              <summary>Fragrance Family</summary>
+              <div class="filter-options">
+                <label><input type="checkbox" value="woody" /> Woody</label>
+                <label><input type="checkbox" value="fresh" /> Fresh</label>
+                <label><input type="checkbox" value="floral" /> Floral</label>
+                <label
+                  ><input type="checkbox" value="oriental" /> Oriental</label
+                >
+                <label
+                  ><input type="checkbox" value="aromatic" /> Aromatic</label
+                >
+                <label><input type="checkbox" value="citrus" /> Citrus</label>
+              </div>
+            </details>
+          </div>
+
+          <div class="filter-group">
+            <details open>
+              <summary>Longevity</summary>
+              <div class="filter-options">
+                <label
+                  ><input type="checkbox" value="moderate" /> Moderate</label
+                >
+                <label
+                  ><input type="checkbox" value="long" /> Long Lasting</label
+                >
+                <label
+                  ><input type="checkbox" value="very-long" /> Very Long
+                  Lasting</label
+                >
+              </div>
+            </details>
+          </div>
+
+          <div class="filter-group">
+            <details open>
+              <summary>Sillage</summary>
+              <div class="filter-options">
+                <label><input type="checkbox" value="soft" /> Soft</label>
+                <label
+                  ><input type="checkbox" value="moderate" /> Moderate</label
+                >
+                <label><input type="checkbox" value="strong" /> Strong</label>
+              </div>
+            </details>
+          </div>
+
+          <button class="clear-filters" type="reset">Clear All Filters</button>
+        </aside>
+
+        <!-- Perfume Collection -->
+        <div class="perfume-collection">
+          <div class="collection-header">
+            <p>Explore our collection</p>
+            <span>128 Fragrances</span>
+          </div>
+
+          <div class="perfume-grid">
+            <article class="perfume-card">
+              <div class="perfume-image">
+                <img
+                  src="assets/images/layton.jpg"
+                  alt="Parfums de Marly Layton"
+                />
+                <button
+                  class="wishlist-btn"
+                  aria-label="Add Layton to wishlist"
+                >
+                  ♡
+                </button>
+              </div>
+
+              <div class="perfume-info">
+                <span class="perfume-brand">Parfums de Marly</span>
+                <h3>Layton</h3>
+                <p>Men · Oriental</p>
+              </div>
+            </article>
+
+            <article class="perfume-card">
+              <div class="perfume-image">
+                <img src="assets/images/aventus.jpg" alt="Creed Aventus" />
+                <button
+                  class="wishlist-btn"
+                  aria-label="Add Aventus to wishlist"
+                >
+                  ♡
+                </button>
+              </div>
+
+              <div class="perfume-info">
+                <span class="perfume-brand">Creed</span>
+                <h3>Aventus</h3>
+                <p>Men · Chypre</p>
+              </div>
+            </article>
+
+            <article class="perfume-card">
+              <div class="perfume-image">
+                <img
+                  src="assets/images/sauvage-elixir.jpg"
+                  alt="Dior Sauvage Elixir"
+                />
+                <button
+                  class="wishlist-btn"
+                  aria-label="Add Sauvage Elixir to wishlist"
+                >
+                  ♡
+                </button>
+              </div>
+
+              <div class="perfume-info">
+                <span class="perfume-brand">Dior</span>
+                <h3>Sauvage Elixir</h3>
+                <p>Men · Spicy</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="pagination">
+            <button class="page-btn" disabled>Previous</button>
+
+            <button class="page-number active">1</button>
+            <button class="page-number">2</button>
+            <button class="page-number">3</button>
+
+            <span>...</span>
+
+            <button class="page-number">10</button>
+
+            <button class="page-btn">Next</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">ESSORA</a>
+          <p>Discover the fragrance that defines you.</p>
+        </div>
+
+        <div class="footer-links">
+          <div>
+            <h3>Explore</h3>
+            <a href="explore.html">All Fragrances</a>
+            <a href="discover.html">Discover</a>
+            <a href="compare.html">Compare</a>
+          </div>
+
+          <div>
+            <h3>About</h3>
+            <a href="#">Our Story</a>
+            <a href="#">Contact</a>
+            <a href="#">Privacy Policy</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 ESSORA. All rights reserved.</p>
+      </div>
+    </footer>
+    >
+  </body>
+</html>
