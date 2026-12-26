@@ -4,22 +4,20 @@ An editorial-style perfume discovery website built around curated fragrance pres
 
 ## Overview
 
-ESSORA is a frontend project exploring how a visual identity and structured product content can support fragrance discovery. The interface organizes perfume information into dedicated discovery and exploration pages.
+ESSORA is a frontend portfolio project exploring how visual identity and product presentation can support fragrance discovery. The current homepage presents a curated set of fragrance highlights through a responsive carousel.
 
-## Features
+## Current features
 
 - Editorial-inspired visual design
-- Dedicated Discover and Explore pages
-- Structured fragrance data stored in JSON
-- Product-focused browsing experience
-- Responsive frontend layout
+- Responsive homepage layout
+- Interactive fragrance carousel with previous / next controls and pagination
+- Dedicated Discover and Explore page layouts
 
 ## Tech stack
 
 - HTML5
 - CSS3
 - Vanilla JavaScript
-- JSON
 
 ## Repository structure
 
@@ -34,15 +32,18 @@ ESSORA/
 ├── data/
 │   └── perfumes.json
 ├── js/
+│   ├── carousel.js
 │   └── main.js
 ├── index.html
 ├── discover.html
 └── explore.html
 ```
 
+The homepage currently loads `js/carousel.js` for carousel interactions. The existing `js/main.js` file is not loaded by the homepage and needs a separate cleanup before it is reused.
+
 ## Run locally
 
-The project does not currently require a build step.
+The current frontend does not require a build step.
 
 ```bash
 git clone https://github.com/mahyawr24/ESSORA.git
@@ -54,7 +55,7 @@ Then open http://localhost:8000 in your browser.
 
 ## Project status
 
-The frontend was developed as a portfolio and learning project. It demonstrates client-side web development, structured content, and interface design.
+The frontend is a portfolio and learning project. Some navigation destinations and product experiences are still placeholders and require implementation.
 
 ## Author
 
