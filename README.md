@@ -1,59 +1,60 @@
 # ESSORA
 
-An editorial-style perfume discovery website focused on exploring fragrances through curated product presentation and comparison-oriented browsing.
+An editorial-style perfume discovery website built around curated fragrance presentation and an elegant browsing experience.
 
 ## Overview
 
-ESSORA is a frontend project built around a refined visual identity for fragrance discovery. It presents perfume products in an editorial format and organizes the browsing experience around discovering and exploring fragrances.
+ESSORA is a frontend project exploring how a visual identity and structured product content can support fragrance discovery. The interface organizes perfume information into dedicated discovery and exploration pages.
 
-## Highlights
+## Features
 
-- Luxury-inspired editorial interface
-- Dedicated discovery and exploration pages
-- Product-focused presentation
-- Structured product data
-- Responsive web layout
+- Editorial-inspired visual design
+- Dedicated Discover and Explore pages
+- Structured fragrance data stored in JSON
+- Product-focused browsing experience
+- Responsive frontend layout
 
-## Technology
+## Tech stack
 
 - HTML5
 - CSS3
-- JavaScript
+- Vanilla JavaScript
 - JSON
 
-## Project structure
-
-The codebase is organized around page templates, shared styles and scripts, and structured product data.
+## Repository structure
 
 ```text
 ESSORA/
+├── assets/
+│   └── images/
+├── css/
+│   ├── style.css
+│   ├── discover.css
+│   └── explore.css
+├── data/
+│   └── perfumes.json
+├── js/
+│   └── main.js
 ├── index.html
 ├── discover.html
-├── explore.html
-├── assets/
-├── css/
-├── data/
-└── js/
+└── explore.html
 ```
 
 ## Run locally
 
-No build step is currently required.
+The project does not currently require a build step.
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/mahyawr24/ESSORA.git
-   cd ESSORA
-   ```
-2. Start a local static server:
-   ```bash
-   python -m http.server 8000
-   ```
-3. Open http://localhost:8000 in your browser.
+```bash
+git clone https://github.com/mahyawr24/ESSORA.git
+cd ESSORA
+python -m http.server 8000
+```
+
+Then open http://localhost:8000 in your browser.
 
 ## Project status
 
-The frontend project was completed as a portfolio / learning project. The repository is retained as a demonstration of interface design and client-side web development.
+The frontend was developed as a portfolio and learning project. It demonstrates client-side web development, structured content, and interface design.
 
 ## Author
 
